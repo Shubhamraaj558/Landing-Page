@@ -23,4 +23,4 @@
   
 ## Credit
 
-Customized and styled by **Shubham Kumar**.
+👨‍💻Customized and styled by **Shubham Kumar**.
