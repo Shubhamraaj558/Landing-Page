@@ -1,25 +1,26 @@
-# SafarNama
-# Landing-Page
+# ✈️ SafarNama
 
-SafarNama is a frontend travel landing page concept built with HTML and CSS, featuring a hero section, navigation bar, destination search UI, and a member sign-in card.
+**SafarNama** is a responsive frontend travel and stay landing page concept built with HTML, CSS, and Vanilla JavaScript—featuring a full-bleed hero layout, glassmorphism member sign-in card, and interactive preview modals.
 
-## Features
+## ✨ Features
 
-- **Hero & Navigation:** Full-bleed travel banner with quick section links and call-to-action buttons.
-- **Search Bar UI:** Input field for searching destinations (static UI; backend search pending).
-- **Member Sign-In Card:** Glassmorphism login form layout with social icon links.
-- **Custom Styling:** Teal and amber visual theme with hover transitions.
+- **🧭 Responsive Navigation:** Desktop navbar with a collapsible mobile menu toggle and smooth link interactions.
+- **🌄 Hero & Call-to-Action:** Full-bleed travel banner with clear typography and quick action buttons.
+- **🔍 Interactive Preview Mode:** Custom toast notifications and preview modals for search, navigation, and sign-in actions.
+- **🔐 Glassmorphism Sign-In Card:** Styled login UI with basic input validation and social OAuth preview triggers.
+- **📱 Mobile-First Breakpoints:** Optimized layout across desktop, tablet, and mobile viewports.
 
-## Tech Stack
+## 🛠️ Tech Stack
 
-- HTML5
-- CSS3 (Flexbox, backdrop-filter)
-- Ionicons
+- **HTML5** — Semantic structure & accessible attributes
+- **CSS3** — Flexbox, Glassmorphism (`backdrop-filter`), & Media Queries
+- **JavaScript (ES6)** — DOM interactions, modal/toast state, & form checks
+- **Ionicons** — Vector UI & social icons
 
-## Run Locally
+## 🚀 Run Locally
 
-1. Clone or download the repository.
-
+1. Clone or download the repository:
+  
 ## Credit
 
 Customized and styled by **Shubham Kumar**.
